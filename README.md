@@ -61,5 +61,5 @@
 
 ## Activity
 
-- Mash-Up 15, 16th iOS (2025.02 ~ )
+- Mash-Up 15, 16th iOS / 17th Branding Team Lead (2025.02 ~ )
 - SOPT 34, 35th iOS (2024.03 ~ 2025.01)
