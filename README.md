@@ -23,10 +23,21 @@
 
 ## Stack & Tools
 
+**iOS**
 <p>
 <img src="https://img.shields.io/badge/Swift-F05138?&style=flat-square&logo=Swift&logoColor=white"/>
 <img src="https://img.shields.io/badge/SwiftUI-2C68B5?&style=flat-square&logo=Swift&logoColor=white"/>
 <img src="https://img.shields.io/badge/Xcode-147EFB?&style=flat-square&logo=Xcode&logoColor=white"/>
+</p>
+
+**AI & Backend**
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 </p>
 
 ## Project
