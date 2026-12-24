@@ -19,6 +19,9 @@
   <a href="https://wakatime.com/@2d44752f-7ff7-4324-b37f-91b5c35a1c70">
     <img src="https://wakatime.com/badge/user/2d44752f-7ff7-4324-b37f-91b5c35a1c70.svg" alt="wakatime">
   </a>
+  <a href="https://tokscale.ai/u/hooni0918">
+    <img src="https://tokscale.ai/api/badge/hooni0918/svg?compact=1&style=flat-square" alt="Tokscale Tokens">
+  </a>
 </div>
 
 ## Stack & Tools
